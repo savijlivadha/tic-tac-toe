@@ -473,7 +473,7 @@
     "@babel/template" "^7.29.17"
     "@babel/types" "^7.29.20"
 
-"@babel/parser@^7.1.0", "@babel/parser@^7.20.0", "@babel/parser@^7.20.7", "@babel/parser@^7.29.0", "@babel/parser@^7.29.17", "@babel/parser@^7.29.20", "@babel/parser@^7.29.21", "@babel/parser@^7.29.9":
+"@babel/parser@^7.1.0", "@babel/parser@^7.20.0", "@babel/parser@^7.20.7", "@babel/parser@^7.29.17", "@babel/parser@^7.29.20", "@babel/parser@^7.29.21", "@babel/parser@^7.29.9":
   version "7.29.21"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.21.tgz#3b40ae07c86aa42d23a8914ca97fca63f0544db2"
   integrity sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==
@@ -854,7 +854,7 @@
     "@babel/parser" "^7.29.17"
     "@babel/types" "^7.29.17"
 
-"@babel/traverse@^7.20.7", "@babel/traverse@^7.24.7", "@babel/traverse@^7.25.9", "@babel/traverse@^7.27.1", "@babel/traverse@^7.28.5", "@babel/traverse@^7.28.6", "@babel/traverse@^7.29.0", "@babel/traverse@^7.29.10", "@babel/traverse@^7.29.17", "@babel/traverse@^7.29.20":
+"@babel/traverse@^7.20.7", "@babel/traverse@^7.24.7", "@babel/traverse@^7.25.9", "@babel/traverse@^7.27.1", "@babel/traverse@^7.28.5", "@babel/traverse@^7.28.6", "@babel/traverse@^7.29.10", "@babel/traverse@^7.29.17", "@babel/traverse@^7.29.20":
   version "7.29.20"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.20.tgz#fccf880b1695018ce81ba9fa0d98ef5a1095d086"
   integrity sha512-yJWBUn9KwtMmRXwyAd0fSntKcxke1Mre5zP58Img03DpZnp1Rz/w4OFAn0y/7Jz3EaaonB8ENwe68URV8d8Rhg==
@@ -875,39 +875,39 @@
     "@babel/helper-string-parser" "^7.29.20"
     "@babel/helper-validator-identifier" "^7.29.20"
 
-"@expo/cli@^58.1.26":
-  version "58.1.26"
-  resolved "https://registry.yarnpkg.com/@expo/cli/-/cli-58.1.26.tgz#2655817b8bc2ef6e7edcbeefef4bbc2df94c75f9"
-  integrity sha512-RjJS4DdZyaZUYOuukWvIYM4eJxZoRwjpBk+L7yGex70VBuOeaCMKz4aGaUF5VcNKi9X8ePksRMcMbt7HmolkQg==
+"@expo/cli@^59.0.5":
+  version "59.0.6"
+  resolved "https://registry.yarnpkg.com/@expo/cli/-/cli-59.0.6.tgz#aba3bc1c2462c13f4c41225053cbfbed9fed4bb2"
+  integrity sha512-oTcR2vUD+nMyzfvPrNk7Yoi3K92/XF/jKyNtv2Cc+S9mf6Zvn4EUYAzM4xloCZD6m5kpxX3OOnnWqBWpMTz4UA==
   dependencies:
     "2g" "^1.0.1"
-    "@expo/code-signing-certificates" "^0.0.7"
-    "@expo/config" "~58.0.13"
-    "@expo/config-plugins" "~58.0.14"
+    "@expo/code-signing-certificates" "0.1.0-canary.2"
+    "@expo/config" "~59.0.4"
+    "@expo/config-plugins" "~59.0.4"
     "@expo/devcert" "^1.2.2"
-    "@expo/env" "~2.6.0"
-    "@expo/image-utils" "^0.12.7"
-    "@expo/inline-modules" "^0.2.11"
-    "@expo/json-file" "^11.2.1"
-    "@expo/log-box" "^58.0.16"
-    "@expo/log-box-utils" "^58.0.2"
+    "@expo/env" "~2.7.0"
+    "@expo/image-utils" "^0.13.1"
+    "@expo/inline-modules" "^0.3.4"
+    "@expo/json-file" "^11.3.0"
+    "@expo/log-box" "^59.0.3"
+    "@expo/log-box-utils" "^59.0.0"
     "@expo/metro" "~58.1.1"
-    "@expo/metro-config" "58.0.28"
-    "@expo/metro-file-map" "^58.0.10"
-    "@expo/osascript" "^2.8.1"
-    "@expo/package-manager" "^1.14.2"
-    "@expo/platforms" "^58.0.1"
-    "@expo/plist" "^0.10.2"
-    "@expo/prebuild-config" "^58.0.21"
-    "@expo/require-utils" "^58.0.6"
-    "@expo/router-server" "^58.0.28"
-    "@expo/schema-utils" "^58.0.3"
+    "@expo/metro-config" "59.0.6"
+    "@expo/metro-file-map" "^59.0.0"
+    "@expo/osascript" "^2.9.0"
+    "@expo/package-manager" "^1.15.0"
+    "@expo/platforms" "^59.0.0"
+    "@expo/plist" "^0.11.1"
+    "@expo/prebuild-config" "^59.0.4"
+    "@expo/require-utils" "^59.0.0"
+    "@expo/router-server" "^59.0.4"
+    "@expo/schema-utils" "^59.0.0"
     "@expo/spawn-async" "^1.8.0"
     "@expo/ws-tunnel" "^2.1.2"
     "@expo/xcpretty" "^4.4.6"
-    "@react-native/asset-utils" "0.88.2"
-    "@react-native/dev-middleware" "0.88.2"
-    "@react-native/js-polyfills" "0.88.2"
+    "@react-native/asset-utils" "0.89.1"
+    "@react-native/dev-middleware" "0.89.1"
+    "@react-native/js-polyfills" "0.89.1"
     accepts "^1.3.8"
     agent-cli-detector "^0.1.8"
     arg "^5.0.2"
@@ -915,14 +915,13 @@
     bplist-parser "^0.3.1"
     chalk "^4.0.0"
     ci-info "^3.3.0"
-    compression "^1.7.4"
+    compression "^1.8.2"
     connect "^3.7.0"
     dnssd-advertise "^1.1.6"
-    expo-server "^58.1.2"
+    expo-server "^59.0.1"
     fetch-nodeshim "^0.4.10"
     lan-network "^0.2.1"
     multitars "^1.0.2"
-    node-forge "^1.4.0"
     npm-package-arg "^11.0.0"
     ora "^3.4.0"
     picomatch "^4.0.4"
@@ -940,24 +939,28 @@
     tinyglobby "^0.2.15"
     toqr "^0.1.1"
     wrap-ansi "^7.0.0"
-    ws "^8.12.1"
+    ws "^8.23.1"
 
-"@expo/code-signing-certificates@^0.0.7":
-  version "0.0.7"
-  resolved "https://registry.yarnpkg.com/@expo/code-signing-certificates/-/code-signing-certificates-0.0.7.tgz#fefb3c3e8ee85f0ef906d41f0c7ee2fcca43e236"
-  integrity sha512-zP0tnfqrFFRL8INtOaQ6XwEYfdIpIH9vrEo7y0bHQGQa50z4/QWXE5CI4nRUHxqFW4MVWOwXFg1hom1aAZHNkQ==
+"@expo/code-signing-certificates@0.1.0-canary.2":
+  version "0.1.0-canary.2"
+  resolved "https://registry.yarnpkg.com/@expo/code-signing-certificates/-/code-signing-certificates-0.1.0-canary.2.tgz#276ea9db0f86fb53770a8f7121bb196f969b32a0"
+  integrity sha512-0uQpRC2SSLc+7JYlYFiU06IoOvbmnR/M3g08+1HJmxRQcM0o9a2pmL7wUEBHLh+Jz+13frz/RBxtZ1u1FparXw==
   dependencies:
-    node-forge "^1.4.0"
+    "@peculiar/asn1-csr" "^2.11.1"
+    "@peculiar/asn1-schema" "^2.11.1"
+    "@peculiar/asn1-x509" "^2.11.1"
+    "@peculiar/utils" "^2.0.3"
+    asn1js "^3.1.0"
 
-"@expo/config-plugins@~58.0.14":
-  version "58.0.14"
-  resolved "https://registry.yarnpkg.com/@expo/config-plugins/-/config-plugins-58.0.14.tgz#0b8fd64240a8a724820993f347c03418ed058e06"
-  integrity sha512-2R96Wy16bE3tty+LibRcYQf/0EuX1UvlmdlQfcsE1YuGiBzjAAX0pUATzys+J8+V7iSmohRITAWNOrjR/42yFQ==
+"@expo/config-plugins@~59.0.3", "@expo/config-plugins@~59.0.4":
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/@expo/config-plugins/-/config-plugins-59.0.4.tgz#488ee92d2079d285d170b2f6e8e2f0672f746ef9"
+  integrity sha512-aMuv0cCxoHBWCYBh7hXm7SIGcOSgbkzubz5UusClLFQBt93aMCqmQFaTvPd/YFvtyJXN1Ex8UhDufKAU48l+TA==
   dependencies:
-    "@expo/config-types" "^58.0.3"
-    "@expo/json-file" "~11.2.1"
-    "@expo/plist" "^0.10.2"
-    "@expo/require-utils" "^58.0.6"
+    "@expo/config-types" "^59.0.3"
+    "@expo/json-file" "~11.3.0"
+    "@expo/plist" "^0.11.1"
+    "@expo/require-utils" "^59.0.0"
     "@expo/sdk-runtime-versions" "^1.0.1"
     chalk "^4.1.2"
     debug "^4.3.5"
@@ -967,21 +970,21 @@
     xcode "^4.0.0"
     xml2js "0.6.0"
 
-"@expo/config-types@^58.0.3":
-  version "58.0.3"
-  resolved "https://registry.yarnpkg.com/@expo/config-types/-/config-types-58.0.3.tgz#5459806014b87d28a817ae4ad4f7c001798c8bce"
-  integrity sha512-wyfrwkTT/hQHzwyqkXkngKxoOa8L6ovsTP4h/UukS1mTmssee5et6HOPoN5RtawdJPnm5JO28f//C/wXlpka8Q==
+"@expo/config-types@^59.0.3":
+  version "59.0.3"
+  resolved "https://registry.yarnpkg.com/@expo/config-types/-/config-types-59.0.3.tgz#ea5b906218fc435a79d2b524fbdf03e2b1ff2669"
+  integrity sha512-mkegkHlzO2iULaoxkYbT1kvzyarY5YmrsvHowX6a8uqkiYX2BF2+mLrBwy6OgCEHj/92HUmaWkDI3NI17g/gCA==
 
-"@expo/config@~58.0.13":
-  version "58.0.13"
-  resolved "https://registry.yarnpkg.com/@expo/config/-/config-58.0.13.tgz#b918f916e48f0789856c5d3ec52256dce1e84fb7"
-  integrity sha512-/6TFc+/VyI27/rVdZX9BLYWMUzBtbQO/9Fs8JDVNVs9QrW7wqpftsX79xtPOnPc+z3UVhy1zGlUtuqt5rkCZqQ==
+"@expo/config@~59.0.3", "@expo/config@~59.0.4":
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/@expo/config/-/config-59.0.4.tgz#d9b49c7a5fb0e0070662dc102c1ebc439c792428"
+  integrity sha512-BuALrboSwIEWTxtJ7MjinflgWZunuite4N/4jBef4btFd6Tz4N3ZeJHWi1BcreHnKFjoKbCt8F8ivYRXmEVEog==
   dependencies:
-    "@expo/config-plugins" "~58.0.14"
-    "@expo/config-types" "^58.0.3"
-    "@expo/json-file" "^11.2.1"
-    "@expo/platforms" "^58.0.1"
-    "@expo/require-utils" "^58.0.6"
+    "@expo/config-plugins" "~59.0.4"
+    "@expo/config-types" "^59.0.3"
+    "@expo/json-file" "^11.3.0"
+    "@expo/platforms" "^59.0.0"
+    "@expo/require-utils" "^59.0.0"
     resolve-workspace-root "^2.0.0"
     semver "^7.7.4"
     slugify "^1.3.4"
@@ -994,32 +997,32 @@
     "@expo/sudo-prompt" "^9.3.1"
     debug "^3.1.0"
 
-"@expo/devtools@~58.0.2":
-  version "58.0.2"
-  resolved "https://registry.yarnpkg.com/@expo/devtools/-/devtools-58.0.2.tgz#62bbb3ec3c5e1a93ec03ba7742bb0850691e6b1d"
-  integrity sha512-WBj/K+vv8JPSmY70ennL04YYOHkpEsGGkfuVY9lfv4XO7Qhbt5qz4q6W7maME194I5oGcimRMigUFfWNkBe90w==
+"@expo/devtools@~59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/devtools/-/devtools-59.0.0.tgz#4c0891027e1fc80e5371cf9db2663db2009edb4d"
+  integrity sha512-YmZdze6Qof4JSrKbzf2O/sDXHw2C+S1KSkVr6uDccMleE0nvuJYQG+U6v1d9RzirBptvOLeVcozu1oTwfV8zNw==
   dependencies:
     chalk "^4.1.2"
 
-"@expo/dom-webview@^58.0.2", "@expo/dom-webview@~58.0.2":
-  version "58.0.2"
-  resolved "https://registry.yarnpkg.com/@expo/dom-webview/-/dom-webview-58.0.2.tgz#f90a43ebc4647bb42a40fd4c080c39f1e689e760"
-  integrity sha512-bLkREoP7qL3rEuzxP60xG+TjdPoGjbnZfxkvYo5imJxGWfKMOf7x962W06Pu+WWAr4gcDRk16iA+Clg8D0zjCg==
+"@expo/dom-webview@^59.0.0", "@expo/dom-webview@~59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/dom-webview/-/dom-webview-59.0.0.tgz#dfa48dbb3c8f0b7f62275d8120655e5f25d1e374"
+  integrity sha512-lxjRNZLmu8qcG7zGvpIf9hTrUhS8Yo7TpKaNQl9NGOWYQ7zicJ1QcJN/QPhMYY23HaV9xV6aDZo4GwLdfxEFNg==
 
-"@expo/env@^2.6.0", "@expo/env@~2.6.0":
-  version "2.6.0"
-  resolved "https://registry.yarnpkg.com/@expo/env/-/env-2.6.0.tgz#0c78108512b2481bccd6654ae319bf3874dddf40"
-  integrity sha512-pSNESQU0IGhLs/A3QlNPoh/acb1vWU7N721OjaIm3JT8yzgZymIM/m4x2y73YwpEtqgwWsCl6+japtq2PtXIPw==
+"@expo/env@^2.7.0", "@expo/env@~2.7.0":
+  version "2.7.0"
+  resolved "https://registry.yarnpkg.com/@expo/env/-/env-2.7.0.tgz#f38140af01e3283ef2a85ebffa7beb777021c336"
+  integrity sha512-dsrNtOSkR6TYFJkWnlLGDj1WB/upoxjchTSw3q1sFfwlIW3q4kDsC1aHkCVbkU9zgs0wXgLMufD+d0m+sjt7cA==
   dependencies:
     chalk "^4.0.0"
     debug "^4.3.4"
 
-"@expo/fingerprint@^0.22.0":
-  version "0.22.0"
-  resolved "https://registry.yarnpkg.com/@expo/fingerprint/-/fingerprint-0.22.0.tgz#9736719e49c83dc805e71566706e138e070211db"
-  integrity sha512-1ezPuF3rjCoKO0AADfx+ia260UZxKHuLMt+B+Q+asmA/hW/dcwUNt4gDMWIFUB6mKmWRYUwBtVcafrFZZgOXbw==
+"@expo/fingerprint@^0.23.0":
+  version "0.23.0"
+  resolved "https://registry.yarnpkg.com/@expo/fingerprint/-/fingerprint-0.23.0.tgz#baa45b67e6c41b7ab4e1a3b1313e65885b6cbccd"
+  integrity sha512-MxeaJRGjzAzQllmj3IejJ2AqM/Zad4faCKPtKDG2++yGE1mXn+wr9f6lIzUq39E6d9wN8CQCQcQNT0k8GlpUDQ==
   dependencies:
-    "@expo/env" "^2.6.0"
+    "@expo/env" "^2.7.0"
     "@expo/spawn-async" "^1.8.0"
     arg "^5.0.2"
     chalk "^4.1.2"
@@ -1046,77 +1049,76 @@
     semver "7.3.2"
     tempy "0.3.0"
 
-"@expo/image-utils@^0.12.7":
-  version "0.12.7"
-  resolved "https://registry.yarnpkg.com/@expo/image-utils/-/image-utils-0.12.7.tgz#298dd926e85734cb4d2e686c1dd5c80849974eb5"
-  integrity sha512-fuiRQxvvkbj932BamtYh1UKuyRJ5tXBJ3XxpGm5pT4zzynPmygd3RtOQrzIhcsIZGcG6i1n+KvrszYRnk3evqQ==
+"@expo/image-utils@^0.13.1":
+  version "0.13.1"
+  resolved "https://registry.yarnpkg.com/@expo/image-utils/-/image-utils-0.13.1.tgz#0de14c77b321d8350d55bdc4e490ca17df5001ed"
+  integrity sha512-dte2t2ANiiIdI+ams23+OckCjnF4inzJYCDlikkKqfq8Oo9lFi+UxFBwMYPeii/xuvem4i5UNT8P1J4tklBDSw==
   dependencies:
-    "@expo/require-utils" "^58.0.6"
+    "@expo/require-utils" "^59.0.0"
     "@expo/spawn-async" "^1.8.0"
     chalk "^4.0.0"
     jimp-compact "0.16.1"
     parse-png "^2.1.0"
     semver "^7.7.4"
 
-"@expo/inline-modules@^0.2.11":
-  version "0.2.11"
-  resolved "https://registry.yarnpkg.com/@expo/inline-modules/-/inline-modules-0.2.11.tgz#a96aa128ba61e73597abc2c872d3858053def19d"
-  integrity sha512-H+ajCjJfEZHGBt8PeeZyk/368DeQ2ASoBNk9v8/sDAYmoFZ+2UB+xPDHQ7uQx+PYm7oBMOXLrG42HramHX7d7Q==
+"@expo/inline-modules@^0.3.4":
+  version "0.3.4"
+  resolved "https://registry.yarnpkg.com/@expo/inline-modules/-/inline-modules-0.3.4.tgz#a0bc984ddd53f3cff972da1977105dbda014f8cd"
+  integrity sha512-09U2dee4p+aBWVM1UWvIjAcTjglXdu+2f/BrkBWBfwYoTr2FD7dXnwJyzp5b29tc5uXDzoCDQ0zTep3xM5WA+w==
   dependencies:
-    "@expo/config-plugins" "~58.0.14"
+    "@expo/config-plugins" "~59.0.4"
 
-"@expo/json-file@^11.2.1", "@expo/json-file@~11.2.1":
-  version "11.2.1"
-  resolved "https://registry.yarnpkg.com/@expo/json-file/-/json-file-11.2.1.tgz#57176987ed1060b0aa504defa4cc1a5079341184"
-  integrity sha512-UPhKoFCj8BcwgLB1rKQ1CuR/REITnZLiqxHEHOeH1tPsdXcHGtUDh0P5bLbr7oU0nKVdtJ5rzyKx8jniMQdESQ==
+"@expo/json-file@^11.3.0", "@expo/json-file@~11.3.0":
+  version "11.3.0"
+  resolved "https://registry.yarnpkg.com/@expo/json-file/-/json-file-11.3.0.tgz#d2052c2d37273be4e6258aba4a664c8314ea6dd3"
+  integrity sha512-ImHEymCdKQ3ei8oOw+2Z6TtOMBQyZ38wJrOg3Kzhe8/te87jrVNDfXIF7eFG0HyB3lhJlMR/piKwyHcY7Di3TA==
   dependencies:
     "@babel/code-frame" "^7.20.0"
     json5 "^2.2.3"
 
-"@expo/local-build-cache-provider@^58.0.13":
-  version "58.0.13"
-  resolved "https://registry.yarnpkg.com/@expo/local-build-cache-provider/-/local-build-cache-provider-58.0.13.tgz#14647aeff43aa901cd008e67aa2fac953dbab0e8"
-  integrity sha512-bqmBvCdc51IfXt4t3jp4p7UN/ff0PulhHSPAxGbyjqs6SfXd4getX2vXao9ghAUWMa/xmScfzUMEv9s5kTgEUQ==
+"@expo/local-build-cache-provider@^59.0.3":
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/@expo/local-build-cache-provider/-/local-build-cache-provider-59.0.4.tgz#609eb474e9053a69fb5efbda6819c6d708fd0c80"
+  integrity sha512-Yz7DNr1OW0ne33Iy3VbHGI81imSJlH7KHI8sdTRvdpq/J9HA8T8HtfOiKP3ubIDJUU6RqSvpq0DOL8FCN5UW3A==
   dependencies:
-    "@expo/config" "~58.0.13"
+    "@expo/config" "~59.0.4"
     chalk "^4.1.2"
 
-"@expo/log-box-utils@^58.0.2":
-  version "58.0.2"
-  resolved "https://registry.yarnpkg.com/@expo/log-box-utils/-/log-box-utils-58.0.2.tgz#9c6ee08372765020c59723da19cf63295b478049"
-  integrity sha512-My8Lwe9FU/yDwwzqwi5LN2rzzDcJqIAZKrD9f0XHZEKz/FQnWJYdt1rsV7+RwqMGeGq2XsxTCVT1ggTCOvumxw==
+"@expo/log-box-utils@^59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/log-box-utils/-/log-box-utils-59.0.0.tgz#753807da3e65190ad58a963d3ef6d340aca7b948"
+  integrity sha512-h5bg99FNnF5ODebza9z/yOGxTeIiAVs5e96kZCCdrSZTNtD1fdueS13+V8R+Ona1spqFV3sYHx15bJCjpZU+SA==
 
-"@expo/log-box@^58.0.16":
-  version "58.0.16"
-  resolved "https://registry.yarnpkg.com/@expo/log-box/-/log-box-58.0.16.tgz#b5b6c04ec9f8795d6dee1b14c2d17f6a4be43a8d"
-  integrity sha512-4/0NuTxzegCMlvCCkueKGSeaYDCN044nmnV6ST7BlhH57DOAr6amCbBU6g5h0gU//qKF8SheuaXN6IPUR/sJBQ==
+"@expo/log-box@^59.0.3":
+  version "59.0.3"
+  resolved "https://registry.yarnpkg.com/@expo/log-box/-/log-box-59.0.3.tgz#a75c3ca4b9bcaa9dcb472c1aca846136a181614c"
+  integrity sha512-Sr0Hd7Ax9S+o6vQhzspX5jCkbjaQPPkyIQKKHsakg+TNHO8DbaVDkFnzIUhgyvyMw0iSdwfmpDYi5aX8RS0KRA==
   dependencies:
-    "@expo/dom-webview" "^58.0.2"
-    "@expo/log-box-utils" "^58.0.2"
+    "@expo/dom-webview" "^59.0.0"
+    "@expo/log-box-utils" "^59.0.0"
     anser "^1.4.9"
     stacktrace-parser "^0.1.10"
 
-"@expo/metro-config@58.0.28", "@expo/metro-config@~58.0.28":
-  version "58.0.28"
-  resolved "https://registry.yarnpkg.com/@expo/metro-config/-/metro-config-58.0.28.tgz#f2095da47dcd3366c486f17508434ebbd0f4a64e"
-  integrity sha512-Ge8bMF3E0whyX3m7xZ5m25ttM2VR0joGrbeQgVD7C+cQPZkNSHz7bu85Hk0SNWcVNSLu0Xs2OUxQrHGjND4BkA==
+"@expo/metro-config@59.0.6", "@expo/metro-config@~59.0.5":
+  version "59.0.6"
+  resolved "https://registry.yarnpkg.com/@expo/metro-config/-/metro-config-59.0.6.tgz#c96dfefde75df307aa2c9080f91fe7a5fc8b5946"
+  integrity sha512-rMdYw/04Q/kUyYbQ4h4y4NqvGGSVSeG9hGV1zlg49UgPW0XXOU8WF+0U/AU5b42wV8DpUIuUllejQeBRSuWayQ==
   dependencies:
     "2g" "^1.0.1"
     "@babel/code-frame" "^7.20.0"
     "@babel/core" "^7.20.0"
     "@babel/generator" "^7.20.5"
-    "@expo/config" "~58.0.13"
-    "@expo/env" "~2.6.0"
-    "@expo/json-file" "~11.2.1"
+    "@expo/config" "~59.0.4"
+    "@expo/env" "~2.7.0"
+    "@expo/json-file" "~11.3.0"
     "@expo/metro" "~58.1.1"
-    "@expo/platforms" "^58.0.1"
-    "@expo/require-utils" "^58.0.6"
+    "@expo/platforms" "^59.0.0"
+    "@expo/require-utils" "^59.0.0"
     "@expo/spawn-async" "^1.8.0"
-    "@jridgewell/gen-mapping" "^0.3.13"
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.5.5"
     "@jridgewell/trace-mapping" "^0.3.31"
-    "@react-native/js-polyfills" "0.88.2"
+    "@react-native/js-polyfills" "0.89.1"
     browserslist "^4.25.0"
     chalk "^4.1.0"
     debug "^4.3.2"
@@ -1129,10 +1131,10 @@
     resolve-from "^5.0.0"
     tinyglobby "^0.2.15"
 
-"@expo/metro-file-map@^58.0.10":
-  version "58.0.10"
-  resolved "https://registry.yarnpkg.com/@expo/metro-file-map/-/metro-file-map-58.0.10.tgz#889fc558b0f90d82fd3e08044ff167ae80c5ef28"
-  integrity sha512-GMG9/aKPNsm+NVSlOAPWYOwbOE+zpP3E6R0hGVNCAO+ZSiiEPvdKaL3JdmNIL3Y/AzjD8GLXm0sIJG1ndWEdwg==
+"@expo/metro-file-map@^59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/metro-file-map/-/metro-file-map-59.0.0.tgz#33f9c1f5c03f5a6593aa37489663a4806dab4866"
+  integrity sha512-U1mNrkyEmhNaTce9QBLN/yBDp8PL2YxM0+FGzngelpUAxvD56NV2qlUe8TNGp/IYwJKKFl9glE+UhRq43qLipA==
   dependencies:
     "2g" "^1.0.1"
     debug "^4.3.4"
@@ -1160,94 +1162,93 @@
     metro-transform-plugins "0.88.2"
     metro-transform-worker "0.88.2"
 
-"@expo/modules-macros-linux-arm64@0.33.0":
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/@expo/modules-macros-linux-arm64/-/modules-macros-linux-arm64-0.33.0.tgz#8e1d612084a4fed3bbf71324567f3e5d039f0cd8"
-  integrity sha512-5F4L/IJThOBq3oRo9NB5BI4+Od8K2YDTbU+2IHgsnXsrTc5icQtOlLwHOEfExghjo0PHCXGap4zprfOKvtANxw==
+"@expo/modules-macros-linux-arm64@0.50.0":
+  version "0.50.0"
+  resolved "https://registry.yarnpkg.com/@expo/modules-macros-linux-arm64/-/modules-macros-linux-arm64-0.50.0.tgz#e8af61d3c834fa7a3aef942585301f44648e199d"
+  integrity sha512-+9MUBckhe61Ppwj/Q8pNCk3MCgkFd5qDONI8V8VUW1ZFOPEYc4rPJJZrPYQd0niVO1Q0esfLKW3Kvhz7CPBGoA==
 
-"@expo/modules-macros-linux-x64@0.33.0":
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/@expo/modules-macros-linux-x64/-/modules-macros-linux-x64-0.33.0.tgz#84d1525f7a1439e389cd9b8e4f70d7090aa2171a"
-  integrity sha512-G3kxfmMpH7BDtoeBVeJA4vh5O3kQ3wmjmSfDremRBWENHKwHJXTOsyerLQqkJC39oPKCuXgXhzvp+/5qy+DyvA==
+"@expo/modules-macros-linux-x64@0.50.0":
+  version "0.50.0"
+  resolved "https://registry.yarnpkg.com/@expo/modules-macros-linux-x64/-/modules-macros-linux-x64-0.50.0.tgz#0664b5443f78c73e5f8b20d45fdf2a9a7fe0eed8"
+  integrity sha512-y7plahC0cumCm+e6atc4v5dbEBDki/jSeTBUV10cTpdGvpdEaBYv/jBcTj3vkWimHKQ+29rO1ueCZ32Y+zCyxQ==
 
-"@expo/modules-macros-win32-arm64@0.33.0":
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/@expo/modules-macros-win32-arm64/-/modules-macros-win32-arm64-0.33.0.tgz#a28b32da201acc94ac5842cf2d7db7b813220d9b"
-  integrity sha512-sAYEhKqywo+38UcWt1KLNzJkSkpba4HYybSSZfpFsoA28/MCBupFZggkbU/E9z81fZeuiWVA2Ote1fp8ogqRAA==
+"@expo/modules-macros-win32-arm64@0.50.0":
+  version "0.50.0"
+  resolved "https://registry.yarnpkg.com/@expo/modules-macros-win32-arm64/-/modules-macros-win32-arm64-0.50.0.tgz#812dc062db9d580023d8b345cdd2381672efd50f"
+  integrity sha512-2WMepdskS5snPsCeuYhcs0u3r5jY/04AF8kacpcQ1uz1ulr8FVsSVew0YwL/220R+ef3sGE3RScfZJMjGT5T/Q==
 
-"@expo/modules-macros-win32-x64@0.33.0":
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/@expo/modules-macros-win32-x64/-/modules-macros-win32-x64-0.33.0.tgz#68db81067c7e66ed650686f27bf2a069510fa96a"
-  integrity sha512-O7tmET8ehVpmocxpVUlXkV9yfKCNo3uKvpN7wNyWcJlEIM6xo+WZuN4RDtndExI6CE5wn8Io608US+BYtrE9+w==
+"@expo/modules-macros-win32-x64@0.50.0":
+  version "0.50.0"
+  resolved "https://registry.yarnpkg.com/@expo/modules-macros-win32-x64/-/modules-macros-win32-x64-0.50.0.tgz#487b585395a155591171121737a74f513bd36900"
+  integrity sha512-wA5T/mFot8YuBjfD+sp8HvpGzHx98zh03kVcT+w7He1wh6mH7tXnM8dZ/a8z5tTemiAmOvrzJur5Wv+TRwSWTQ==
 
-"@expo/osascript@^2.8.1":
-  version "2.8.1"
-  resolved "https://registry.yarnpkg.com/@expo/osascript/-/osascript-2.8.1.tgz#b1cec514ef77ad9c37bc4fc235e03af79d0dbc6c"
-  integrity sha512-SCi+6q6uOkGhiAn6AIP/OPFgaIq/iKD2oYpnAOg2rShHStJ8ey7wyT127RbOaZXmlcY/62rHOX1WiiMnD8u/BA==
+"@expo/osascript@^2.9.0":
+  version "2.9.0"
+  resolved "https://registry.yarnpkg.com/@expo/osascript/-/osascript-2.9.0.tgz#502ad848dba613ce47f17c2de670ddeed72ed7b0"
+  integrity sha512-ANAVKIQcshZZbrndFizjhlJ0Dir1sIOzJP1btOxyn68sWBH9SJa9FjCyXhpazaT8ncgkfW/TKzfNP2f7cnPATw==
   dependencies:
     "@expo/spawn-async" "^1.8.0"
 
-"@expo/package-manager@^1.14.2":
-  version "1.14.2"
-  resolved "https://registry.yarnpkg.com/@expo/package-manager/-/package-manager-1.14.2.tgz#49ed74b75b5e2b68e67b761c20f315b11654dd8b"
-  integrity sha512-sftl0eRVVCarI6grMdjAB3jX2pX1Mt3cdSnajlXS4QyeDkaKRM/ntBy6dcagj1VL0+cEfEqctlyvinmlZdNubg==
+"@expo/package-manager@^1.15.0":
+  version "1.15.0"
+  resolved "https://registry.yarnpkg.com/@expo/package-manager/-/package-manager-1.15.0.tgz#6b25e5665f3ff5f935f59e533e71bad8f0cb599c"
+  integrity sha512-LRKgepiGxyucqjQZkReVxU0mosTL6CW1e6siS0mEu7agmGRib+SG5Q7Pj/kkj6abq5CugQzuk67DouqyJQQ7aQ==
   dependencies:
-    "@expo/json-file" "^11.2.1"
+    "@expo/json-file" "^11.3.0"
     "@expo/spawn-async" "^1.8.0"
     chalk "^4.0.0"
     npm-package-arg "^11.0.0"
     ora "^3.4.0"
     resolve-workspace-root "^2.0.0"
 
-"@expo/platforms@^58.0.1":
-  version "58.0.1"
-  resolved "https://registry.yarnpkg.com/@expo/platforms/-/platforms-58.0.1.tgz#526095d181b8b97724e4079b8a55c9203834b453"
-  integrity sha512-KtLrtAvpShq16l9lTxd2fZSjULxcGxXrJTHA31iUVqrc+Af7aTAJW4ZB3yQBgi/w+kSb6BB/CG9RXI0ohbMm6g==
+"@expo/platforms@^59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/platforms/-/platforms-59.0.0.tgz#9f52e8302700925ad432208d88eef8cb4cadbb89"
+  integrity sha512-clrUK9N3BW3ltrQOwsQEXJsRsQgSm+2HCraVtRoe8kS/N+Jz0tOLCLwOd6zpCU3z9/qjsj2lFzujQ2v2IUeuQA==
 
-"@expo/plist@^0.10.2":
-  version "0.10.2"
-  resolved "https://registry.yarnpkg.com/@expo/plist/-/plist-0.10.2.tgz#c96d5ed5b54aca61002b3cd263980a5e16e43685"
-  integrity sha512-kaCDdGLtezkt5s1w7iCaISNJ+RkNac/1yBYYE8XyXLSJu3czGHZKzJGQ8fFOrpEGm6GdlIHFpzVeiF01ZVyHyg==
+"@expo/plist@^0.11.1":
+  version "0.11.1"
+  resolved "https://registry.yarnpkg.com/@expo/plist/-/plist-0.11.1.tgz#632eb715f6e6d58fbfbba17ba2585d147aa40d8f"
+  integrity sha512-jr+EHNHEDoVaaymXHAmSxZIpBTexhiA/IvR2rZPKP+2AlKRSBMn+xq24BvgD6zm4zuVODc5zumplIKru6tBPRw==
   dependencies:
-    "@xmldom/xmldom" "^0.8.8"
+    "@xmldom/xmldom" "^0.8.15"
     xmlbuilder "^15.1.1"
 
-"@expo/prebuild-config@^58.0.21":
-  version "58.0.21"
-  resolved "https://registry.yarnpkg.com/@expo/prebuild-config/-/prebuild-config-58.0.21.tgz#9306890cee0135daef9e9680fdad024957311d65"
-  integrity sha512-FFM5R2LbcIww0+eBVpT/Ba3Wh/nOEDOMgGXRJdoQZVUfkZXyPA2pWvhOzWD2Ze6mDZG1aDEEiaeyJZ92d3pRMQ==
+"@expo/prebuild-config@^59.0.4":
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/@expo/prebuild-config/-/prebuild-config-59.0.4.tgz#eadc13b44a108aa6fef87b270d50a885affd1ed3"
+  integrity sha512-AuEgUcoN7ZutI5KoZIELTwoSmfb9sY7/zrEA+Kdk7Z1/H6REgiaqIJZU5JHWvNqMRkbA1uwa2J0Uaw+onUsKkQ==
   dependencies:
-    "@expo/config" "~58.0.13"
-    "@expo/config-plugins" "~58.0.14"
-    "@expo/config-types" "^58.0.3"
-    "@expo/image-utils" "^0.12.7"
-    "@expo/json-file" "^11.2.1"
-    "@react-native/normalize-colors" "0.88.1"
+    "@expo/config" "~59.0.4"
+    "@expo/config-plugins" "~59.0.4"
+    "@expo/config-types" "^59.0.3"
+    "@expo/image-utils" "^0.13.1"
+    "@expo/json-file" "^11.3.0"
+    "@expo/require-utils" "^59.0.0"
+    "@react-native/normalize-colors" "0.89.1"
     debug "^4.3.1"
-    expo-modules-autolinking "~58.1.0"
-    resolve-from "^5.0.0"
     semver "^7.7.4"
 
-"@expo/require-utils@^58.0.6":
-  version "58.0.6"
-  resolved "https://registry.yarnpkg.com/@expo/require-utils/-/require-utils-58.0.6.tgz#0baae831b3d4560ac82ff8a564700aafefae3489"
-  integrity sha512-k9Ce7indjY3+nRBNT6wKw7NghN7pP6WhFnYNjuDiAypwjtVgaZHpD9fo0/g3/emDUpM6ebl8Ekz/teyUGfD9og==
+"@expo/require-utils@^59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/require-utils/-/require-utils-59.0.0.tgz#88c6057f2ddaf3bd288d35ee7e598b0c4cb119a3"
+  integrity sha512-2uY+9LSB6JVChSvu88WiccTmOX6d/runnGTNkQtHowsylWfr49A4TaSnvOwfD/OWjwXPJp8PXHjsUfQmCtU8WA==
   dependencies:
     "@babel/code-frame" "^7.20.0"
     "@babel/core" "^7.25.2"
     "@babel/plugin-transform-modules-commonjs" "^7.24.8"
 
-"@expo/router-server@^58.0.28":
-  version "58.0.28"
-  resolved "https://registry.yarnpkg.com/@expo/router-server/-/router-server-58.0.28.tgz#bde57ed7a465eb8b6048236d92b4d6a86781c69e"
-  integrity sha512-KdXO7HE7LGKeiMgssfI//WnbfqVaPkQtREt+5oI5JodlhG74gvqPZ7Jv22LAJkBndLVK+mdQnf2ebDtusLZirg==
+"@expo/router-server@^59.0.4":
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/@expo/router-server/-/router-server-59.0.4.tgz#cf8e9bc888b87f98e9e4d305ee40c0ddb7ea0e36"
+  integrity sha512-8c9LtCxdXkEvk9EoRK0yspeLN3diX5gj9tnxY3PjpEKYK7wEJXR1cOnU85D3qzwDUBNd4+GOEs3Rn0AdW8sH3g==
   dependencies:
     debug "^4.3.4"
 
-"@expo/schema-utils@^58.0.3":
-  version "58.0.3"
-  resolved "https://registry.yarnpkg.com/@expo/schema-utils/-/schema-utils-58.0.3.tgz#d2f7c81e617424dffea872062c6f660ae4982f1f"
-  integrity sha512-DwoMEpT3H+r1lU+YUEP10UcUW7sDKmfvgE7oA+zQeuGyi0XxDSDgRZUUZ5nOGp+lymmTicoIUKkoN7rByuI04g==
+"@expo/schema-utils@^59.0.0":
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/@expo/schema-utils/-/schema-utils-59.0.0.tgz#9c80146f4d79f98591ea3c44ae8db0b99c2be0a6"
+  integrity sha512-F004DqK842k2Y/Xhmc8c5IZ4jbqOiR6/Jb99u0nxEk9TRtgNWfONjSq2Q/3yJc3K41jCfpoy1Trd3ddYhccqCA==
 
 "@expo/sdk-runtime-versions@^1.0.1":
   version "1.0.1"
@@ -1343,7 +1344,7 @@
     "@types/yargs" "^17.0.8"
     chalk "^4.0.0"
 
-"@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.13":
+"@jridgewell/gen-mapping@^0.3.12":
   version "0.3.13"
   resolved "https://registry.yarnpkg.com/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz#6342a19f44347518c93e43b1ac69deb3c4656a1f"
   integrity sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==
@@ -1501,6 +1502,42 @@
   resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.154.0.tgz#0a4f2adaeef41d1931861adca8166b7615e5a49a"
   integrity sha512-KYOUGQFlLWR+s4QMV2Q9ko38TZm7EdO87Qm7rvZLqk/webse/cDjtyxKhg/47l0byCbs/k46LT8qc4PKjAikzA==
 
+"@peculiar/asn1-csr@^2.11.1":
+  version "2.11.1"
+  resolved "https://registry.yarnpkg.com/@peculiar/asn1-csr/-/asn1-csr-2.11.1.tgz#bffbe1efd42b0f58834261e207331389d447d609"
+  integrity sha512-KVfbXaKng8886/tOPG55t5K1XkTkGbR4amjIJzytXWobFU5nZgw/sKnSpa1hxP17nUSsrOF/7Mt9WUYeyLsi6Q==
+  dependencies:
+    "@peculiar/asn1-schema" "^2.11.1"
+    "@peculiar/asn1-x509" "^2.11.1"
+    asn1js "^3.0.10"
+    tslib "^2.8.1"
+
+"@peculiar/asn1-schema@^2.11.1":
+  version "2.11.1"
+  resolved "https://registry.yarnpkg.com/@peculiar/asn1-schema/-/asn1-schema-2.11.1.tgz#cb6d532bed05326847f92a0c6b7bc76d7e7dfff6"
+  integrity sha512-jaU9OaCcbZUdyXx9hMETZB9xoNmxTGjOGFqd3cOwKFkpKnyKd9WxF3uqj4PvX4cyOMP9bSdHg5YyML2qtx/d/g==
+  dependencies:
+    "@peculiar/utils" "^2.0.2"
+    asn1js "^3.0.10"
+    tslib "^2.8.1"
+
+"@peculiar/asn1-x509@^2.11.1":
+  version "2.11.1"
+  resolved "https://registry.yarnpkg.com/@peculiar/asn1-x509/-/asn1-x509-2.11.1.tgz#4fd12c118be06a55ea8828a1bc86fd5d3a45d636"
+  integrity sha512-SXU4/X6B3FquqQAN6ARI0bFDUV7+L1WlvPEPMKzEMkstd2D7UyM0r93fv241+OjdhqAKYGx5MvV3gzZMAp0APA==
+  dependencies:
+    "@peculiar/asn1-schema" "^2.11.1"
+    "@peculiar/utils" "^2.0.2"
+    asn1js "^3.0.10"
+    tslib "^2.8.1"
+
+"@peculiar/utils@^2.0.2", "@peculiar/utils@^2.0.3":
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/@peculiar/utils/-/utils-2.0.3.tgz#a27ca4c4b73652e110f19a7d16d664f458a5528e"
+  integrity sha512-+oL3HPFRIZ1St2K50lWCXiioIgSoxzz7R1J3uF6neO2yl1sgmpgY6XXJH4BdpoDkMWznQTeYF6oWNDZLCdQ4eQ==
+  dependencies:
+    tslib "^2.8.1"
+
 "@react-native-material/core@^1.3.7":
   version "1.3.7"
   resolved "https://registry.yarnpkg.com/@react-native-material/core/-/core-1.3.7.tgz#8233a3681b3ba046a400493daa0878aa3c0bf04a"
@@ -1509,36 +1546,18 @@
     chroma-js "^2.4.2"
     react-native-flex-layout "^0.1.5"
 
-"@react-native/asset-utils@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.88.2.tgz#a719c020b8108a28fe06b6bff94d6eb0ffd4aa9e"
-  integrity sha512-pgCxATgFs5rR7f61ZluwEIW4WDc3qH9HlFqY9NxBO02SgoO9pfhMG/RmDu3TlVLprsfXGLb5hStbd2VEnnARCg==
-
 "@react-native/asset-utils@0.89.1":
   version "0.89.1"
   resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.89.1.tgz#967944d43e74a372986bf735c13df8c0bc2daf08"
   integrity sha512-AVQuCCxXJm1Z1AflcggZG1AMEEeq/2tM+BMAQ+eodvoBtBpmx6e564cz6AyEwe7TJ+CNYjo0xY5bsMb11+70xw==
 
-"@react-native/babel-plugin-codegen@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.88.2.tgz#a335006879773ed31a24277070815b8a40b4a22a"
-  integrity sha512-YtJCKfzFnGKOAGRrJhNTvs/eRlD+Fs8TIB74mWl9ZWWdM6rrfebaYb/PtNvqK8ZpwvBpJk9UROw3HCNup9UFYg==
+"@react-native/babel-plugin-codegen@0.89.1":
+  version "0.89.1"
+  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.89.1.tgz#5ce26a426565555cf6ce1ee8549aebdbbbc7f303"
+  integrity sha512-35x6vUrZ2auj2mYh0FU6TOY/efxg8CNMsafP2DxMaDCjKezuV8GSkhmxk8TNi1w6ZMSxUF/lu+BID0XNPykkSg==
   dependencies:
-    "@babel/traverse" "^7.29.0"
-    "@react-native/codegen" "0.88.2"
-
-"@react-native/codegen@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/codegen/-/codegen-0.88.2.tgz#10e65df679e2df9488d57a43983ba6351b7201b1"
-  integrity sha512-ghUtN8yszpUdMQD05veBTPC1uk0mdACAL16XPcKO4HbDgaZPxMD02jPobxDGaoQEbA2o1SjTqABh7Z0qs1zQCg==
-  dependencies:
-    "@babel/core" "^7.25.2"
-    "@babel/parser" "^7.29.0"
-    flow-parser "0.327.0"
-    invariant "^2.2.4"
-    nullthrows "^1.1.1"
-    tinyglobby "^0.2.15"
-    yargs "^17.6.2"
+    "@babel/traverse" "^7.29.10"
+    "@react-native/codegen" "0.89.1"
 
 "@react-native/codegen@0.89.1":
   version "0.89.1"
@@ -1566,24 +1585,10 @@
     metro "^0.88.0"
     semver "^7.1.3"
 
-"@react-native/debugger-frontend@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/debugger-frontend/-/debugger-frontend-0.88.2.tgz#d8eb740550dd40fd6d031eef8e4b272d4a640eb6"
-  integrity sha512-r5yro2casktUG7vBazCBrEI8MdDJTRfEO4R+Bw1HysLgdGOh9bq5ajhRK7VhHBdtaEYJzZpah6Irv5UAGyQr9g==
-
 "@react-native/debugger-frontend@0.89.1":
   version "0.89.1"
   resolved "https://registry.yarnpkg.com/@react-native/debugger-frontend/-/debugger-frontend-0.89.1.tgz#c425c535cd56709ad0cf20098ea855ddcb7975af"
   integrity sha512-dDAB0xtmWS2Zd9kWtjvs+mRXLknMnBWJccjbR3DRddOgqEBn7VCD1DF4iimsUbVqhMKsda+8VqSOxiIKjDNAoA==
-
-"@react-native/debugger-shell@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/debugger-shell/-/debugger-shell-0.88.2.tgz#166a3f3667dd53672175df2ef173a5f190f58b68"
-  integrity sha512-k1B3RlZHk0qQUQXhCHSj4bhlGFRRbC8V6CrAlC7h1dI5EGaQxwkRSNlTwJ0cqvRBcmSVW2pL92ormaaeQs9kDQ==
-  dependencies:
-    cross-spawn "^7.0.6"
-    debug "^4.4.0"
-    fb-dotslash "0.5.8"
 
 "@react-native/debugger-shell@0.89.1":
   version "0.89.1"
@@ -1593,22 +1598,6 @@
     cross-spawn "^7.0.6"
     debug "^4.4.0"
     fb-dotslash "0.5.8"
-
-"@react-native/dev-middleware@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/dev-middleware/-/dev-middleware-0.88.2.tgz#743721fb474042fc7a4dec51209160eb3f2f9ece"
-  integrity sha512-/B32/GqJUw3VGmslSB0WHYuNMbcx04sk/FZb3yjkqzI/yBSikAP5FJjBFoqfUY8ZYrqltdT7gFtmcNwaurx27w==
-  dependencies:
-    "@isaacs/ttlcache" "^1.4.1"
-    "@react-native/debugger-frontend" "0.88.2"
-    "@react-native/debugger-shell" "0.88.2"
-    connect "^3.6.5"
-    debug "^4.4.0"
-    invariant "^2.2.4"
-    nullthrows "^1.1.1"
-    open "^8.4.2"
-    serve-static "^1.16.2"
-    ws "^7.5.10"
 
 "@react-native/dev-middleware@0.89.1":
   version "0.89.1"
@@ -1631,15 +1620,10 @@
   resolved "https://registry.yarnpkg.com/@react-native/gradle-plugin/-/gradle-plugin-0.89.1.tgz#ad4b8bdfce227b61ec1008e7eaa89f412a781fd1"
   integrity sha512-lU+TZ5h/nC292zg3xb9FxwSEGrO1n27d43nX/7mtM3fD9pNKBClDy2Pabedd5ZIaGSdBrtXaJGuub1WDXOOnPw==
 
-"@react-native/js-polyfills@0.88.2":
-  version "0.88.2"
-  resolved "https://registry.yarnpkg.com/@react-native/js-polyfills/-/js-polyfills-0.88.2.tgz#2afa2582bb1f19ec106fd2a5c7aab93d06e18ce6"
-  integrity sha512-qdmrWtqwbywTUUUkIOGNYWQm/ZAGdpMEQVCjY4oBlvPdaF8SLxKhvqTX8jpPUTcJ2C6WIhDkmLEn66J0aaeBBA==
-
-"@react-native/normalize-colors@0.88.1":
-  version "0.88.1"
-  resolved "https://registry.yarnpkg.com/@react-native/normalize-colors/-/normalize-colors-0.88.1.tgz#9c91cefe19a675b59c90216c8f77bc991c135a7a"
-  integrity sha512-2SAKiLyZRf+peBLkhhJWGY5vC26w1Uj9QBgUZvjAnOxjgeEKUGBE5riPS0R7+YoqSrRL0w8ucwZB4M+vvy9HMg==
+"@react-native/js-polyfills@0.89.1":
+  version "0.89.1"
+  resolved "https://registry.yarnpkg.com/@react-native/js-polyfills/-/js-polyfills-0.89.1.tgz#0f6ec3c537885b92e764899d7249766119584b58"
+  integrity sha512-DVj4N9361vSykPyoXwJ84fVmvsOB3b/5G9dhkZYXbg7u9OCW9YrpOCW5ElrF5Wwfx0Tm6Xij5ajFnAq6HDUFbw==
 
 "@react-native/normalize-colors@0.89.1", "@react-native/normalize-colors@^0.89.0":
   version "0.89.1"
@@ -2022,11 +2006,6 @@
   resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.0.2.tgz#cf3b7b0d6ce5635daca4c8e01c189cdcde47ec3c"
   integrity sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g==
 
-"@ungap/structured-clone@^1.3.0":
-  version "1.3.0"
-  resolved "https://registry.yarnpkg.com/@ungap/structured-clone/-/structured-clone-1.3.0.tgz#d06bbb384ebcf6c505fde1c3d0ed4ddffe0aaff8"
-  integrity sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==
-
 "@webassemblyjs/ast@1.14.1", "@webassemblyjs/ast@^1.14.1":
   version "1.14.1"
   resolved "https://registry.yarnpkg.com/@webassemblyjs/ast/-/ast-1.14.1.tgz#a9f6a07f2b03c95c8d38c4536a1fdfb521ff55b6"
@@ -2148,7 +2127,7 @@
     "@webassemblyjs/ast" "1.14.1"
     "@xtuc/long" "4.2.2"
 
-"@xmldom/xmldom@^0.8.8":
+"@xmldom/xmldom@^0.8.15":
   version "0.8.15"
   resolved "https://registry.yarnpkg.com/@xmldom/xmldom/-/xmldom-0.8.15.tgz#71ebf80729e4e95221d519ac9b1e1eaea7784907"
   integrity sha512-/5NV/vDALVFDXgLmfsy9TRCBlKwO2LNBFzpzvb9iIj+jR+eSc6DLYYvVOdivT/jm7MtU6TebYuRmzEOI7w40UA==
@@ -2344,6 +2323,15 @@ asap@~2.0.6:
   resolved "https://registry.npmjs.org/asap/-/asap-2.0.6.tgz"
   integrity sha1-5QNHYR1+aQlDIIu9r+vLwvuGbUY=
 
+asn1js@^3.0.10, asn1js@^3.1.0:
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/asn1js/-/asn1js-3.1.0.tgz#332de2e8241f229531013990d1ecda958aaf5cf5"
+  integrity sha512-HWYi1THkOqguCiO+vwj09ZkQFD2kKEsejYHAYCtX0D80WVdoDnvRc9IukXX/jeb0T9NRWJnRtqwdbHltnFjwXA==
+  dependencies:
+    pvtsutils "^1.3.6"
+    pvutils "^1.2.0"
+    tslib "^2.8.1"
+
 async@^3.2.4:
   version "3.2.4"
   resolved "https://registry.yarnpkg.com/async/-/async-3.2.4.tgz#2d22e00f8cddeb5fde5dd33522b56d1cf569a81c"
@@ -2395,10 +2383,10 @@ babel-plugin-react-compiler@^1.0.0:
   dependencies:
     "@babel/types" "^7.26.0"
 
-babel-plugin-react-native-web@~0.21.4:
-  version "0.21.4"
-  resolved "https://registry.yarnpkg.com/babel-plugin-react-native-web/-/babel-plugin-react-native-web-0.21.4.tgz#8d65d0b23cde34b6440e9fa833adc174b8990d3b"
-  integrity sha512-FSclsDTGi5EcvpbW3TM7s8GLWwQqo5wI9zQqJr2m0IoJRenSkp1+bVvdeZXTNznI5Ms9Bry7DLBR+C5Shb9gtw==
+babel-plugin-react-native-web@~0.22.0:
+  version "0.22.0"
+  resolved "https://registry.yarnpkg.com/babel-plugin-react-native-web/-/babel-plugin-react-native-web-0.22.0.tgz#346c2d650162822346849eb17c4bced359e78ffe"
+  integrity sha512-TWHGurS1s+ZfFa2+EQTZQPLkS25gotowj6kqdJSnCVvKnQa/2KlCvAEuR/4aRhDT3i5DDWcRRh2q/fWctPgY5Q==
 
 babel-plugin-transform-flow-enums@^0.0.2:
   version "0.0.2"
@@ -2407,10 +2395,10 @@ babel-plugin-transform-flow-enums@^0.0.2:
   dependencies:
     "@babel/plugin-syntax-flow" "^7.12.1"
 
-babel-preset-expo@~58.0.31:
-  version "58.0.31"
-  resolved "https://registry.yarnpkg.com/babel-preset-expo/-/babel-preset-expo-58.0.31.tgz#bfaa0fdb66910ddfd7a5592900ab5e731cd20a11"
-  integrity sha512-4xcK1Byef61xORm1dpEWQeK4OyVUEO5eu56Rl2BfZe/lE5R2D7GSQCpH6J5icWvdfWP0o19Yrs3Mg9qmTjjtJg==
+babel-preset-expo@~59.0.4:
+  version "59.0.5"
+  resolved "https://registry.yarnpkg.com/babel-preset-expo/-/babel-preset-expo-59.0.5.tgz#6e42eb2daa6ac096d3e78d41a0cf8576f07d1728"
+  integrity sha512-hbUkzFT1bOrnJO/+7r+83vqTQ2JfgyepjNK0wgvRcfAjVewzqsHR/PxJQ3bM7K95DhMEQIwPdxDltmzm8Vbz9g==
   dependencies:
     "@babel/generator" "^7.20.5"
     "@babel/helper-module-imports" "^7.25.9"
@@ -2448,9 +2436,9 @@ babel-preset-expo@~58.0.31:
     "@babel/plugin-transform-typescript" "^7.25.2"
     "@babel/plugin-transform-unicode-regex" "^7.24.7"
     "@babel/preset-typescript" "^7.23.0"
-    "@react-native/babel-plugin-codegen" "0.88.2"
+    "@react-native/babel-plugin-codegen" "0.89.1"
     babel-plugin-react-compiler "^1.0.0"
-    babel-plugin-react-native-web "~0.21.4"
+    babel-plugin-react-native-web "~0.22.0"
     babel-plugin-transform-flow-enums "^0.0.2"
     debug "^4.3.4"
     flow-parser "^0.340.0"
@@ -2806,7 +2794,7 @@ compressible@~2.0.18:
   dependencies:
     mime-db ">= 1.43.0 < 2"
 
-compression@^1.7.4:
+compression@^1.7.4, compression@^1.8.2:
   version "1.8.2"
   resolved "https://registry.yarnpkg.com/compression/-/compression-1.8.2.tgz#781397127ae2da00c0c5f7c76bda5b2a9b32a49f"
   integrity sha512-o8vI5RE5A6EVVOd9o41jKp41aJom+QTEO/Bx8MYNjexMo/Bv2WOjUfZr+aL0WnYSgymUy6zeguqLTsIhV0gMvQ==
@@ -3345,79 +3333,79 @@ execa@^5.0.0:
     signal-exit "^3.0.3"
     strip-final-newline "^2.0.0"
 
-expo-asset@~58.0.21:
-  version "58.0.21"
-  resolved "https://registry.yarnpkg.com/expo-asset/-/expo-asset-58.0.21.tgz#3f50c25ecc470d7a579d80d9fc8ffba1f56bafeb"
-  integrity sha512-qaJmuTtswggXdBQfiUdpxrVGM7l+tH8iEDHwVDMuxyCF/kAau8sUGVuWrDKYNW4yAx7Z8ncgsT8s27pXjRH5GA==
+expo-asset@~59.0.2:
+  version "59.0.2"
+  resolved "https://registry.yarnpkg.com/expo-asset/-/expo-asset-59.0.2.tgz#b2e348f1fbda2b2ce9ce9e15aba1008ce47d7a92"
+  integrity sha512-rLgtyH90ftJ258LtmQ2bZBJknQcjgbF9+foj3zbLZ0uqvYBImuG0WSoLfEsBJkPBrFmV4LEOP8OhrGVSlK/qVQ==
   dependencies:
-    "@expo/image-utils" "^0.12.7"
-    expo-constants "~58.0.16"
+    "@expo/image-utils" "^0.13.1"
+    expo-constants "~59.0.1"
 
-expo-constants@~58.0.16:
-  version "58.0.16"
-  resolved "https://registry.yarnpkg.com/expo-constants/-/expo-constants-58.0.16.tgz#8a9a3290752dda7fec501f3e5c1bb752e9a72aa9"
-  integrity sha512-sVETnE1ktBMclc2Ve3qNrHhOCCio75a9JdghnJYGbqblmKfrrfE+lO9K4g9kNtmslIBLTK9Dyty6PbubkXs3Yw==
+expo-constants@~59.0.1:
+  version "59.0.1"
+  resolved "https://registry.yarnpkg.com/expo-constants/-/expo-constants-59.0.1.tgz#ab8d21984862807c8f473088a3fe628db623ae57"
+  integrity sha512-bve+x2E+4sG0/zDqUezD8e49HFla1zhG/GYuDPPYkJ0Rqb/UdYDxmHZna0wj+RS2lCDh9xYryHuB9O93eXzjrA==
   dependencies:
-    "@expo/env" "~2.6.0"
-    "@expo/require-utils" "^58.0.6"
+    "@expo/env" "~2.7.0"
+    "@expo/require-utils" "^59.0.0"
 
-expo-file-system@~58.0.18:
-  version "58.0.18"
-  resolved "https://registry.yarnpkg.com/expo-file-system/-/expo-file-system-58.0.18.tgz#8356016cf4cb993ef915eddad996d092cbc13409"
-  integrity sha512-x8gMl8RBXXyJQQ1LYQj3QzIJEwwyKuu3FSzbUTeQRyk5qBjAZ8BfiDT2qJob45mPx5iBCPzCiQkmw4xeI3SR4Q==
+expo-file-system@~59.0.3:
+  version "59.0.3"
+  resolved "https://registry.yarnpkg.com/expo-file-system/-/expo-file-system-59.0.3.tgz#8d0a72d2d171250f972f9ea33fd2e7a518bf8b64"
+  integrity sha512-JGn0bgLrdycu63lNS1UMRdHTFFF6CHALgUKdEVT2HXNHQ9tscnFtau9puoIfM3DqkLHm8j3L0I/GYjo9DYroAg==
 
-expo-font@~58.0.12:
-  version "58.0.12"
-  resolved "https://registry.yarnpkg.com/expo-font/-/expo-font-58.0.12.tgz#5ff24feba8c7d32626e034bd93b5b58aa3c34433"
-  integrity sha512-5m8TJrQ27DT1815P066HBtcHINgD8yuIqH4ca2ZyYwCsPa4QZ8UzOBDtrHnAMWMAlAgol+PGVj9aKeoYov70JA==
+expo-font@~59.0.1:
+  version "59.0.1"
+  resolved "https://registry.yarnpkg.com/expo-font/-/expo-font-59.0.1.tgz#c220c0cb6826c7b1561f7723c47ad7161d6eb24c"
+  integrity sha512-qVIfCBrnOLIg7qPR4A161MLFjw5YLGCatt2IuT+BQdSncda8B2Wf8Nz5jKynCGbQYsLzfi4rMrAwTxoNuDIvjQ==
 
-expo-keep-awake@~58.0.4:
-  version "58.0.4"
-  resolved "https://registry.yarnpkg.com/expo-keep-awake/-/expo-keep-awake-58.0.4.tgz#2e184c222bcf0870d246fc073220c021ba84d4cc"
-  integrity sha512-zXJJRBwMpWl2Q2Aj9rksMe1ncz6aphOPqYnG3rTkCFALZiM22xQCqpQqBloDcQ6g4RdGTy++lRnsDX7MWpK1qw==
+expo-keep-awake@~59.0.0:
+  version "59.0.0"
+  resolved "https://registry.yarnpkg.com/expo-keep-awake/-/expo-keep-awake-59.0.0.tgz#4fdd578c068c25c20e6c07111c48f546ae0cff3e"
+  integrity sha512-+YnyraSAeurNbprBda/tRA1NGurix1GoboaEPiofTZ8aPiKKDG7C8P8CtVDVDtOaaXsfFZ2xibf23KLT1eXTaw==
 
-expo-modules-autolinking@~58.1.0:
-  version "58.1.0"
-  resolved "https://registry.yarnpkg.com/expo-modules-autolinking/-/expo-modules-autolinking-58.1.0.tgz#f5cdd549d83b2fbefa03c2b0639b27c63329c6be"
-  integrity sha512-JAegkS+nC4LVEgKMHAnpWhUxs1BYHHaTJnncVW2EQION1bVz0y8/wEglAeGV+oq4BNS1V7s8zCMTZU0hMi28bA==
+expo-modules-autolinking@~59.0.5:
+  version "59.0.6"
+  resolved "https://registry.yarnpkg.com/expo-modules-autolinking/-/expo-modules-autolinking-59.0.6.tgz#3f0864e34cddb04cbbba97f940f82a115c9c692d"
+  integrity sha512-C0nPN+AOC+44wDzlrrqFJ1by/pNrYM7mVDss9V1QQEZjKX4hM/GDl+ksHXSGf+Si97AVJmgAzY/1HU2zU1C0Og==
   dependencies:
-    "@expo/platforms" "^58.0.1"
-    "@expo/require-utils" "^58.0.6"
+    "@expo/platforms" "^59.0.0"
+    "@expo/require-utils" "^59.0.0"
     "@expo/spawn-async" "^1.8.0"
     chalk "^4.1.0"
     commander "^7.2.0"
 
-expo-modules-cli@~0.5.0:
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/expo-modules-cli/-/expo-modules-cli-0.5.0.tgz#874af34cf9c057a89da90f53d48f3ee85b472ff7"
-  integrity sha512-uBNKkp5NIMo2bmJiQL36EBLNMeX+2GEIxpz10BioT0EGQTsPcgrV0ypfGy31GtPoFOObyc9ibHhklsOtpzhblw==
+expo-modules-cli@~0.6.0:
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/expo-modules-cli/-/expo-modules-cli-0.6.0.tgz#44b3ba1fdf78689e29a1cc537b7f5f6b3f47ce21"
+  integrity sha512-iBjIUFJoxUFm9Y8OS7lCbebcyDRsNgSvqLz2FJA+CPgwYsiBYyuYjYw9YhKgWWqt2lwIzrIaRHC6s/R58rZePA==
   dependencies:
     "@babel/parser" "^7.20.0"
     arg "^5.0.2"
 
-expo-modules-core@~58.2.3:
-  version "58.2.3"
-  resolved "https://registry.yarnpkg.com/expo-modules-core/-/expo-modules-core-58.2.3.tgz#48463f3d0d448ba4e7d0093d008eab2d835b4d71"
-  integrity sha512-RJj5y/2KRWsJyW0wrNOpk1lTiiEvPs6TvyR9M5kocODpvW415H9pH2plH0ceTXxMQtRurQoAFxIQEvRngF1k5g==
+expo-modules-core@~59.0.5:
+  version "59.0.6"
+  resolved "https://registry.yarnpkg.com/expo-modules-core/-/expo-modules-core-59.0.6.tgz#0d102e37a388946945150426e6f8a7c43c8aaa18"
+  integrity sha512-JE156Uf1Ck72tImjm1MOVqsGeoZTqOQ+OdNAtuW+2z5T/NYza5vG5NEq4oHJLBWulKr60iyO9QjxehSf6BJqjw==
   dependencies:
-    expo-modules-jsi "~58.0.24"
-    expo-modules-macros "0.33.0"
+    expo-modules-jsi "~59.0.4"
+    expo-modules-macros "0.50.0"
     invariant "^2.2.4"
 
-expo-modules-jsi@~58.0.24:
-  version "58.0.24"
-  resolved "https://registry.yarnpkg.com/expo-modules-jsi/-/expo-modules-jsi-58.0.24.tgz#13eedf02adce08140cd90596f18a19162d8d0328"
-  integrity sha512-xoJLTtRaCSuxAhJXY0XJn31puGK0ugzke1At92FsjsQ14N62x55JZeY/4qEgzimLP74Vk6OKyCwgHarQs/WCmw==
+expo-modules-jsi@~59.0.4:
+  version "59.0.4"
+  resolved "https://registry.yarnpkg.com/expo-modules-jsi/-/expo-modules-jsi-59.0.4.tgz#7a4a2aaf42f6160a0f46cf55e41af18da4479ac8"
+  integrity sha512-sDbpAbeSHMKg5/5uThdITwBpdyCYeLBoz+cUIYUELeranePGOoxhYSs1qojJMu9aCcJUIpcQ9wnL011X9KbOhg==
 
-expo-modules-macros@0.33.0:
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/expo-modules-macros/-/expo-modules-macros-0.33.0.tgz#35ac475f279537ac0f3102e09bf424af72c06023"
-  integrity sha512-ddrT2jbYPYmiHmzcYOixRemFUUK9qQEb5pOBWgoFoW0gj3sGld1CZX0GwblUXeZMyEX65S9vc1bEhIAGVDRA9w==
+expo-modules-macros@0.50.0:
+  version "0.50.0"
+  resolved "https://registry.yarnpkg.com/expo-modules-macros/-/expo-modules-macros-0.50.0.tgz#518de0db80e6f36eceb893278137d70411463bb8"
+  integrity sha512-snewcFhAtz/EoyvCOdDU216AKC/Xs5R86iDG29E57G0pmVzWf20MOC77grSCilKsq6Ea8m63hsJYjdHKuwSjyQ==
   optionalDependencies:
-    "@expo/modules-macros-linux-arm64" "0.33.0"
-    "@expo/modules-macros-linux-x64" "0.33.0"
-    "@expo/modules-macros-win32-arm64" "0.33.0"
-    "@expo/modules-macros-win32-x64" "0.33.0"
+    "@expo/modules-macros-linux-arm64" "0.50.0"
+    "@expo/modules-macros-linux-x64" "0.50.0"
+    "@expo/modules-macros-win32-arm64" "0.50.0"
+    "@expo/modules-macros-win32-x64" "0.50.0"
 
 expo-pwa@0.0.127:
   version "0.0.127"
@@ -3429,43 +3417,42 @@ expo-pwa@0.0.127:
     commander "2.20.0"
     update-check "1.5.3"
 
-expo-server@^58.1.2:
-  version "58.1.2"
-  resolved "https://registry.yarnpkg.com/expo-server/-/expo-server-58.1.2.tgz#9f62285a69c67243ff8f70539a9da2b98fe592f5"
-  integrity sha512-scpiqNAaRtWYfLIgRPECPg5qsclbLZrdGyVCZH7yFZPZBA1jEwxswyOqo6cNUlr0kfjL/4RpENldrvxYqvrJIg==
+expo-server@^59.0.1:
+  version "59.0.1"
+  resolved "https://registry.yarnpkg.com/expo-server/-/expo-server-59.0.1.tgz#0737c05bdb30618f45188b79e08b9faf3bdc0168"
+  integrity sha512-Bzc+aam/IQW1sCVJ7IOO532Wgknr38EFWOnh4jlaZizu7Mfzc1ynkAs/UMYy6VrTCdZ141hCCwPSV+d6275DTA==
 
 expo-status-bar@^58.0.6:
   version "58.0.6"
   resolved "https://registry.yarnpkg.com/expo-status-bar/-/expo-status-bar-58.0.6.tgz#120865dde6673c40fb95871f3e01590726a3074d"
   integrity sha512-gIIWZtPJlLmVBpsEfNxVZ+w0K0vahcVUxtqEt+JyaZ62hONFljnNVf4OCGUPu6dEaR+Tur9/EkkfYf+Gwynuag==
 
-expo@^58.1.4:
-  version "58.1.4"
-  resolved "https://registry.yarnpkg.com/expo/-/expo-58.1.4.tgz#63b625758a513e152db1ed0fa1cb1c5961ea1b57"
-  integrity sha512-I0Ou4jhkz/8w/wrhFnJgyHLSjiAXOrkGnE8d37FuOKLl2BgZXjLYBOxD3h2XEwGvFgaasUeJXdKGS3vjyuMACQ==
+expo@^59.0.5:
+  version "59.0.5"
+  resolved "https://registry.yarnpkg.com/expo/-/expo-59.0.5.tgz#761e6d1078e3fecb5ff47efed076eb9be6fcadf8"
+  integrity sha512-Ty8nyz8QqEA0zlqMK3EsVLuoo1VguMa0UkhlZkzJDveV+kIwBMfqwmF22+SZaZUPaklCD89hPFsCKljj9wAgiQ==
   dependencies:
     "@babel/runtime" "^7.20.0"
-    "@expo/cli" "^58.1.26"
-    "@expo/config" "~58.0.13"
-    "@expo/config-plugins" "~58.0.14"
-    "@expo/devtools" "~58.0.2"
-    "@expo/dom-webview" "~58.0.2"
-    "@expo/fingerprint" "^0.22.0"
-    "@expo/local-build-cache-provider" "^58.0.13"
-    "@expo/log-box" "^58.0.16"
-    "@expo/log-box-utils" "^58.0.2"
+    "@expo/cli" "^59.0.5"
+    "@expo/config" "~59.0.3"
+    "@expo/config-plugins" "~59.0.3"
+    "@expo/devtools" "~59.0.0"
+    "@expo/dom-webview" "~59.0.0"
+    "@expo/fingerprint" "^0.23.0"
+    "@expo/local-build-cache-provider" "^59.0.3"
+    "@expo/log-box" "^59.0.3"
+    "@expo/log-box-utils" "^59.0.0"
     "@expo/metro" "~58.1.1"
-    "@expo/metro-config" "~58.0.28"
-    "@ungap/structured-clone" "^1.3.0"
-    babel-preset-expo "~58.0.31"
-    expo-asset "~58.0.21"
-    expo-constants "~58.0.16"
-    expo-file-system "~58.0.18"
-    expo-font "~58.0.12"
-    expo-keep-awake "~58.0.4"
-    expo-modules-autolinking "~58.1.0"
-    expo-modules-cli "~0.5.0"
-    expo-modules-core "~58.2.3"
+    "@expo/metro-config" "~59.0.5"
+    babel-preset-expo "~59.0.4"
+    expo-asset "~59.0.2"
+    expo-constants "~59.0.1"
+    expo-file-system "~59.0.3"
+    expo-font "~59.0.1"
+    expo-keep-awake "~59.0.0"
+    expo-modules-autolinking "~59.0.5"
+    expo-modules-cli "~0.6.0"
+    expo-modules-core "~59.0.5"
     pretty-format "^29.7.0"
     react-refresh "^0.14.2"
     whatwg-url-minimum "^0.2.0"
@@ -3670,11 +3657,6 @@ flow-enums-runtime@^0.0.6:
   resolved "https://registry.yarnpkg.com/flow-enums-runtime/-/flow-enums-runtime-0.0.6.tgz#5bb0cd1b0a3e471330f4d109039b7eba5cb3e787"
   integrity sha512-3PYnM29RFXwvAN6Pc/scUfkI7RwhQ/xqyLUyPNlXUp9S40zI8nup9tUSrTLSVnWGBN38FNiGWbwZOB6uR4OGdw==
 
-flow-estree@0.327.0:
-  version "0.327.0"
-  resolved "https://registry.yarnpkg.com/flow-estree/-/flow-estree-0.327.0.tgz#59c1b87cc6c5dd7ad195ac059e9f8efa6c28c2df"
-  integrity sha512-f9vK751YUzD0qaHSpKc5/qQM6gqOlgGS+4ZRqTNcZOpVqn3mC55yEQ6dUG2K1eaVm5FbKkz9CFWe6XNvrkQFQg==
-
 flow-estree@0.336.0:
   version "0.336.0"
   resolved "https://registry.yarnpkg.com/flow-estree/-/flow-estree-0.336.0.tgz#e9e90c68ac69b078b2d167588e47a11e5d240d86"
@@ -3684,13 +3666,6 @@ flow-estree@0.340.0:
   version "0.340.0"
   resolved "https://registry.yarnpkg.com/flow-estree/-/flow-estree-0.340.0.tgz#e86e368f5f33f4f5cc8871a18d3f79122569ebc2"
   integrity sha512-LpYdzPWHsfDAc5nNmVrUPLo8UedFkJqogIxNyVO19tG7qBhvNwjs+Oo4TfWB+2Qa4arFevu3vdbxR5tfWps53g==
-
-flow-parser@0.327.0:
-  version "0.327.0"
-  resolved "https://registry.yarnpkg.com/flow-parser/-/flow-parser-0.327.0.tgz#05ab7e7ab6304a992a151cc89faf9111d89d8596"
-  integrity sha512-/MYZ5hXWf5ozpbdfUDmazMgQXviLxWEiRLH3MppEGDdW0itRVqmB5UaU7QX+SBCDNiq+gEesSVn8nlxmPDyDkw==
-  dependencies:
-    flow-estree "0.327.0"
 
 flow-parser@0.336.0:
   version "0.336.0"
@@ -4936,7 +4911,7 @@ node-fetch@^2.6.0:
   dependencies:
     whatwg-url "^5.0.0"
 
-node-forge@^1, node-forge@^1.4.0:
+node-forge@^1:
   version "1.4.4"
   resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.4.tgz#4f4c87f12432a21acc61fff9a0a00803e19d46da"
   integrity sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==
@@ -5594,6 +5569,18 @@ punycode@^2.1.0:
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/punycode/-/punycode-2.3.0.tgz#f67fa67c94da8f4d0cfff981aee4118064199b8f"
   integrity sha512-rRV+zQD8tVFys26lAGR9WUuS4iUAngJScM+ZRSKtvl5tKeZ2t5bvdNFdNHBW9FWR4guGHlgmsZ1G7BSm2wTbuA==
+
+pvtsutils@^1.3.6:
+  version "1.3.6"
+  resolved "https://registry.yarnpkg.com/pvtsutils/-/pvtsutils-1.3.6.tgz#ec46e34db7422b9e4fdc5490578c1883657d6001"
+  integrity sha512-PLgQXQ6H2FWCaeRak8vvk1GW462lMxB5s3Jm673N82zI4vqtVUPuZdffdZbPDFRoU8kAhItWFtPCWiPpp4/EDg==
+  dependencies:
+    tslib "^2.8.1"
+
+pvutils@^1.2.0:
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/pvutils/-/pvutils-1.2.0.tgz#4b5487a9cccd52d275b0538775790a3ca982bc22"
+  integrity sha512-BbubeCEyTuQjVMakvJQ/Sxbc93F2pwmbsxONT/ZRrwU7Ua38d8unYTwXpTVLAKJ4BDuH9IGztCjQcd/N/39Dvg==
 
 qs@6.13.0:
   version "6.13.0"
@@ -6547,6 +6534,11 @@ tslib@^2.0.3:
   resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.5.0.tgz#42bfed86f5787aeb41d031866c8f402429e0fddf"
   integrity sha512-336iVw3rtn2BUK7ORdIAHTyxHGRIHVReokCR3XjbckJMK7ms8FysBfhLR8IXnAgy7T0PTPNBWKiH514FOW/WSg==
 
+tslib@^2.8.1:
+  version "2.9.1"
+  resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.9.1.tgz#8986213ba2f17f38ba39a7c43d0e565a9134ff5f"
+  integrity sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==
+
 type-fest@^0.21.3:
   version "0.21.3"
   resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-0.21.3.tgz#d260a24b0198436e133fa26a524a6d65fa3b2e37"
@@ -6890,10 +6882,15 @@ ws@^7.5.10, ws@^7.5.11:
   resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.16.tgz#f5a7705cb547fe20c6a12c4f541e01f26550947b"
   integrity sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==
 
-ws@^8.12.1, ws@^8.13.0:
+ws@^8.13.0:
   version "8.23.1"
   resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.1.tgz#7e32c1948f0a77872fa2fd0580970683986b5fdc"
   integrity sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==
+
+ws@^8.23.1:
+  version "8.23.4"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.4.tgz#b941c4bfdb8c3c2388b522115b31de6044acc734"
+  integrity sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==
 
 xcode@^4.0.0:
   version "4.0.0"
