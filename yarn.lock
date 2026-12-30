@@ -1017,10 +1017,10 @@
     chalk "^4.0.0"
     debug "^4.3.4"
 
-"@expo/fingerprint@^0.23.0":
-  version "0.23.0"
-  resolved "https://registry.yarnpkg.com/@expo/fingerprint/-/fingerprint-0.23.0.tgz#baa45b67e6c41b7ab4e1a3b1313e65885b6cbccd"
-  integrity sha512-MxeaJRGjzAzQllmj3IejJ2AqM/Zad4faCKPtKDG2++yGE1mXn+wr9f6lIzUq39E6d9wN8CQCQcQNT0k8GlpUDQ==
+"@expo/fingerprint@^0.23.1":
+  version "0.23.1"
+  resolved "https://registry.yarnpkg.com/@expo/fingerprint/-/fingerprint-0.23.1.tgz#f58402f048c0aa52ce9529b49a606b7bbc44e0cc"
+  integrity sha512-bwmYJrwn49ZvkcaKl4MtAbUA6vtptENT2D9nfXQ+X+wfAMQBu4P4rsOzhG0c9Qdw1ixSjIjj+L2xEQF8Uc1fhQ==
   dependencies:
     "@expo/env" "^2.7.0"
     "@expo/spawn-async" "^1.8.0"
@@ -2400,7 +2400,7 @@ babel-plugin-transform-flow-enums@^0.0.2:
   dependencies:
     "@babel/plugin-syntax-flow" "^7.12.1"
 
-babel-preset-expo@~59.0.5:
+babel-preset-expo@~59.0.6:
   version "59.0.6"
   resolved "https://registry.yarnpkg.com/babel-preset-expo/-/babel-preset-expo-59.0.6.tgz#49c3ed3e876fc0a22078bdf9e95a4557c1d7c24b"
   integrity sha512-71E+CyXOsPB9qwR96d8bSn4fqE/pERMVutc8KWLX4ZPzIkq4UBFi2vIoF/yuPZhHymFMaP3eH6ZRouHM7eCMYg==
@@ -3364,7 +3364,7 @@ expo-keep-awake@~59.0.0:
   resolved "https://registry.yarnpkg.com/expo-keep-awake/-/expo-keep-awake-59.0.0.tgz#4fdd578c068c25c20e6c07111c48f546ae0cff3e"
   integrity sha512-+YnyraSAeurNbprBda/tRA1NGurix1GoboaEPiofTZ8aPiKKDG7C8P8CtVDVDtOaaXsfFZ2xibf23KLT1eXTaw==
 
-expo-modules-autolinking@~59.0.6:
+expo-modules-autolinking@~59.0.7:
   version "59.0.7"
   resolved "https://registry.yarnpkg.com/expo-modules-autolinking/-/expo-modules-autolinking-59.0.7.tgz#ec49f41697606d163358a122002b9e9420baeb51"
   integrity sha512-8PftzjIbm2yz0L0WckTUr3Y9gYB6T1AdlARblri4LcHzXDH05ARfB+YOu/QXmCpxW7+9ARttLdWHuq08gnX02g==
@@ -3427,10 +3427,10 @@ expo-status-bar@^58.0.6:
   resolved "https://registry.yarnpkg.com/expo-status-bar/-/expo-status-bar-58.0.6.tgz#120865dde6673c40fb95871f3e01590726a3074d"
   integrity sha512-gIIWZtPJlLmVBpsEfNxVZ+w0K0vahcVUxtqEt+JyaZ62hONFljnNVf4OCGUPu6dEaR+Tur9/EkkfYf+Gwynuag==
 
-expo@^59.0.6:
-  version "59.0.6"
-  resolved "https://registry.yarnpkg.com/expo/-/expo-59.0.6.tgz#ed739f79de06a48ed341b4058120a80091f28399"
-  integrity sha512-WKaPq/zogLpy4uN3BHIsGCn72FUQBmCCZmnJfjSEu7Bx8pL1pLJ4yZHYLHRqD8PNRGUfScNeQpfmVSGswvDbcA==
+expo@^59.0.7:
+  version "59.0.7"
+  resolved "https://registry.yarnpkg.com/expo/-/expo-59.0.7.tgz#5d13a969aad3fc7e3865d2721960bae6020b62bb"
+  integrity sha512-1nSyq4KlgJqFUGUC8/UidyWKrRbs/UV2/6yZ7vfreBsFZK7e59tqDs43hYNzmeUrGlSf7gp0qMRHR+KIk14TWQ==
   dependencies:
     "@babel/runtime" "^7.20.0"
     "@expo/cli" "^59.0.6"
@@ -3438,19 +3438,19 @@ expo@^59.0.6:
     "@expo/config-plugins" "~59.0.4"
     "@expo/devtools" "~59.0.0"
     "@expo/dom-webview" "~59.0.0"
-    "@expo/fingerprint" "^0.23.0"
+    "@expo/fingerprint" "^0.23.1"
     "@expo/local-build-cache-provider" "^59.0.4"
     "@expo/log-box" "^59.0.3"
     "@expo/log-box-utils" "^59.0.0"
     "@expo/metro" "~58.1.1"
     "@expo/metro-config" "~59.0.6"
-    babel-preset-expo "~59.0.5"
+    babel-preset-expo "~59.0.6"
     expo-asset "~59.0.2"
     expo-constants "~59.0.1"
     expo-file-system "~59.0.3"
     expo-font "~59.0.1"
     expo-keep-awake "~59.0.0"
-    expo-modules-autolinking "~59.0.6"
+    expo-modules-autolinking "~59.0.7"
     expo-modules-cli "~0.6.0"
     expo-modules-core "~59.0.6"
     pretty-format "^29.7.0"
